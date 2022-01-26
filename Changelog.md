@@ -1,10 +1,19 @@
+**Version 1.8.0 - 25/1/22**
+
+  - Users will be alerted with an error dialog if the program fails to execute and report it on GitHub.
+  - The program failed whenever it couldn't find a parameter in the .json file. Now, it assumes those parameters as OFF. _(Refer [Issue #6](https://github.com/redromnon/HeroicBashLauncher/issues/6))_
+
+**Version 1.7.0 - 16/1/22**
+
+  - Auto-Save-Sync parameter removed by default _(Included only if toggled)_
+
 **Version 1.6.1 - 13/1/22**
 
   - Auto-installs Zenity if not present
 
 **Version 1.6 - 8/1/22**
 
-  - GUI dialogs implemented (Using Zenity)
+  - GUI dialogs implemented _(Using Zenity_)
   - Added MangoHUD support for OpenGL games
 
 **Version 1.5 - 29/12/21**
