@@ -1,1 +1,0 @@
-You can find the guide at [Heroic Games Launcher's Wiki.](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Adding-Games-to-Steam-on-Linux)
