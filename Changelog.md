@@ -1,3 +1,6 @@
+**Version 1.8.1 - 3/2/22**
+- The game launch files (bash files) will now be named after the game's actual name for easy identification.
+
 **Version 1.8.0 - 25/1/22**
 
   - Users will be alerted with an error dialog if the program fails to execute and report it on GitHub.
