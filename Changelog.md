@@ -1,3 +1,10 @@
+**Version 1.9.0 - 17/2/22**
+- You no longer need Python3 installed on your system
+- The program now runs from a single executable - just click and run!
+- Updates parameters of each game's bash file individually. Previously updated for all games at once whenever a game was launched.
+- Alerts user if the program fails to execute (if a game's launch parameter settings checking fails)
+- Alerts user if Heroic or Legendary is not installed or no games are installed
+
 **Version 1.8.1 - 3/2/22**
 - The game launch files (bash files) will now be named after the game's actual name for easy identification.
 
