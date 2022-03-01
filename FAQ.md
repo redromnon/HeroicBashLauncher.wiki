@@ -14,10 +14,12 @@ Sure, you can use Legendary's commands to launch your games from the terminal or
 ## Why are my games not launching? I use Heroic via AppImage
 The implementation isn't straightforward as a temporary folder under `/tmp/` gets created every time with a different name whenever the AppImage is executed. This folder contains the path to the `legendary` and `gogdl` binaries that are needed by Heroic Bash Launcher. Thus, Heroic needs to be kept running so that the program finds that temporary folder.
 
-Fortunately, this situation can be easily overcome if the user specifies an alternate Legendary binary. To do this -
+Fortunately, for users with an Epic Games library, this situation can be easily overcome if the user specifies an alternate Legendary binary. To do this -
 1. Go to Settings
 2. Select General
 3. Click the folder icon in **Choose an Alternative Legendary Binary (restart required)**
 4. Navigate to the preferred directory and select the Legendary binary
 
-**Basically, AppImage users will be required to keep the Heroic app open or running in the background to launch their games from the launch files if an alternative Legendary binary is not specified.** Thus, it is recommended that AppImage users [download the Legendary binary](https://github.com/derrod/legendary/releases) and force Heroic to use this binary by following the above steps. This method may also benefit Steam Deck users using Heroic via the AppImage until Flatpak support arrives.
+Unfortunately, there is no such way for GOG users as of now.
+
+**Basically, AppImage users (especially those with a GOG library) will be required to keep the Heroic app open or running in the background to launch their games from the launch files.** Thus, it is recommended that AppImage users [download the Legendary binary](https://github.com/derrod/legendary/releases) and force Heroic to use this binary by following the above steps. This method may also benefit Steam Deck users using Heroic via the AppImage until Flatpak support arrives.
