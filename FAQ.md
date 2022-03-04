@@ -2,9 +2,9 @@ Welcome to the HeroicBashLauncher wiki!
 
 ## What is Heroic Bash Launcher?
 
-Heroic Bash Launcher is a simple program that automatically creates bash scripts to directly launch any Epic Games Store game using [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher). This includes all the launch parameters set in Heroic Games Launcher. Thus, allowing you to launch any game from anywhere you want - terminal or any frontend game launcher/manager.
+Heroic Bash Launcher is a simple program that automatically creates bash scripts to directly launch any Epic Games Store and GOG game using [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher). This includes all the launch parameters set in Heroic Games Launcher. Thus, allowing you to launch any game from anywhere you want - terminal or any frontend game launcher/manager.
 
-Moreover, the game will automatically launch in offline mode if you can't connect to the Epic Servers or don't have an active internet connection.
+Moreover, an Epic game will automatically launch in offline mode if you can't connect to the Epic Servers or don't have an active internet connection.
 
 ## How is it different from Legendary?
 [Legendary](https://github.com/derrod/legendary) is a command-line-based alternative to the Epic Games Launcher. Heroic Games Launcher, another alternative but GUI-based, is itself based on Legendary.
