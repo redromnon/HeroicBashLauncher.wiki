@@ -12,6 +12,9 @@ Moreover, an Epic game will automatically launch in offline mode if you can't co
 Sure, you can use Legendary's commands to launch your games from the terminal or even create your own bash script. But Heroic Bash Launcher is for those who aren't comfortable with the terminal or want to launch their game in one go. Thus, there's no need to always open Heroic Games Launcher to launch your games.
 
 ## Why are my games not launching? I use Heroic via AppImage
+
+### _The following only applies to Bash Launcher v2.0.2 and below_
+
 The implementation isn't straightforward as a temporary folder under `/tmp/` gets created every time with a different name whenever the AppImage is executed. This folder contains the path to the `legendary` and `gogdl` binaries that are needed by Heroic Bash Launcher. Thus, Heroic needs to be kept running so that the program finds that temporary folder.
 
 Fortunately, for users with an Epic Games library, this situation can be easily overcome if the user specifies an alternate Legendary binary. To do this -
