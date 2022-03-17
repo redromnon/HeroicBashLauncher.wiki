@@ -11,6 +11,14 @@ Moreover, an Epic game will automatically launch in offline mode if you can't co
 
 Sure, you can use Legendary's commands to launch your games from the terminal or even create your own bash script. But Heroic Bash Launcher is for those who aren't comfortable with the terminal or want to launch their game in one go. Thus, there's no need to always open Heroic Games Launcher to launch your games.
 
+## Why is Bash Launcher not working? I'm using Heroic via Flatpak
+If you're using Heroic as a Flatpak, firstly make sure to download the `Flatpak.zip` version of Bash Launcher.
+
+Most users may face an issue when running the executable in the form of `bwrap: execvp ./HeroicBashLauncher: No such file or directory` or something similar to this. 
+
+The solution is to enable the _All user files_ or _All system files_ options under **Filesystem** for Heroic Games Launcher in [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal).
+
+
 ## Why are my games not launching? I use Heroic via AppImage
 
 ### _The following only applies to Bash Launcher v2.0.2 and below_
