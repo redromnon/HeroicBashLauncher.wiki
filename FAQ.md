@@ -16,7 +16,7 @@ If you're using Heroic as a Flatpak, firstly make sure to download the `Flatpak.
 
 Most users may face an issue when running the executable in the form of `bwrap: execvp ./HeroicBashLauncher: No such file or directory` or something similar to this. 
 
-The solution is to enable the _All user files_ or _All system files_ options under **Filesystem** for Heroic Games Launcher in [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal).
+The solution is to enable the _All user files_ or set the path the HeroicBashLauncher directory in _Other files_ under **Filesystem** for Heroic Games Launcher in [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal).
 
 
 ## Why are my games not launching? I use Heroic via AppImage
