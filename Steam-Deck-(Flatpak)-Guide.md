@@ -24,6 +24,8 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 3. Repeat **Step 2** to add more games to **Steam**.
 
+4. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games added to your _Library_.
+
 ## Issues
 
 If you're having problems in running the executable or launching a game's launch script - 
