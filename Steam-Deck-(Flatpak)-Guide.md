@@ -18,7 +18,7 @@ _Note: This guide is subject to change over time_
 
 You will find launch scripts for all of your installed games under **GameFiles.** For newly installed games, run the executable again.
 
-1. Double-click the **.sh** files to make sure the game launches without any issues.
+1. Verify if the game launches from **Heroic Games Launcher** without any issues _(Optional - run the **.sh** files too to make sure the games launch)._
 
 2. Run the **AddToSteam.sh** script with a double-click and select a game to be added to **Steam**. You should be greeted by the _Process Finished_ dialog at the end.
 
