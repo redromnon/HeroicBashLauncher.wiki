@@ -10,9 +10,9 @@ _Note: This guide is subject to change over time_
 
 4. [Download the latest release of Bash Launcher (Flatpak version)](https://github.com/redromnon/HeroicBashLauncher/releases).
 
-5. Run the **HeroicBashLauncher executable** in **GameFiles** with a double-click. You should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
+5. In **Flatseal**, enable the _All user files_ or set the path to the HeroicBashLauncher directory in _Other files_ under **Filesystem** for **Heroic Games Launcher**.
 
-6. In **Flatseal**, enable the _All user files_ or set the path to the HeroicBashLauncher directory in _Other files_ under **Filesystem** for **Heroic Games Launcher**.
+6. Run the **HeroicBashLauncher executable** in **GameFiles** with a double-click. You should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
 
 ## Adding and Running Games from Steam
 
