@@ -12,7 +12,7 @@ _Note: This guide is subject to change over time_
 
 5. In **Flatseal**, enable the _All user files_ or set the path to the HeroicBashLauncher directory in _Other files_ under **Filesystem** for **Heroic Games Launcher**.
 
-6. Run the **HeroicBashLauncher executable** in **GameFiles** with a double-click. 
+6. Run the `setup.sh` script. 
 
 7. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
 
