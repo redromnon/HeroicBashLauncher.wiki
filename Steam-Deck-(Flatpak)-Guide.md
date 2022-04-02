@@ -12,19 +12,25 @@ _Note: This guide is subject to change over time_
 
 5. In **Flatseal**, enable the _All user files_ or set the path to the HeroicBashLauncher directory in _Other files_ under **Filesystem** for **Heroic Games Launcher**.
 
-6. Run the **HeroicBashLauncher executable** in **GameFiles** with a double-click. You should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
+6. Run the **HeroicBashLauncher executable** in **GameFiles** with a double-click. 
+
+7. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
+
+8. **If you're a Non-Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
 
 ## Adding and Running Games from Steam
 
 You will find launch scripts for all of your installed games under **GameFiles.** For newly installed games, run the executable again.
 
-1. Verify if the games' **.sh** files launch the game with a double-click. 
+1. Verify if the games' **.sh** files launch the game with a double-click.
 
-2. Run the **AddToSteam.sh** script with a double-click and select a game to be added to **Steam**. You should be greeted by the _Process Finished_ dialog at the end.
+2. **If you're a Steam Deck user**, skip to **Step 5**.
 
-3. Repeat **Step 2** to add more games to **Steam**.
+3. Run the **AddToSteam.sh** script with a double-click and select a game to be added to **Steam**. You should be greeted by the _Process Finished_ dialog at the end.
 
-4. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games added to your _Library_.
+4. Repeat **Step 3** to add more games to **Steam**.
+
+5. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games added to your _Library_.
 
 ## Issues
 
@@ -32,10 +38,11 @@ If you're having problems in running the executable or launching a game's launch
 
 1. Make sure the game launches from **Heroic Games Launcher**.
 
-2. Right-click anywhere on the **HeroicBashLauncher** or **GameFiles** folder and select the "Open in Terminal" or similar option.
+2. Check the logs to debug the issue.
 
-3. Type the following command `./HeroicBashLauncher` or `./<GameName>_Heroic.sh` and run.
+   - For game launch scripts, the logs are present under `GameFiles/logs`
+   - For the program, the log is present in the base directory
 
-The errors will now be displayed on the terminal. Feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Discord.
+Feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Discord.
 
  
