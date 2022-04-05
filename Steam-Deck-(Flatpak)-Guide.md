@@ -36,9 +36,11 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 If you're having problems in running the executable or launching a game's launch script - 
 
-1. Make sure the game launches from **Heroic Games Launcher**.
+- Make sure the game launches from **Heroic Games Launcher**.
 
-2. Check the logs to debug the issue.
+- Sometimes, the program fails to run when Steam is already running in the background. Exit Steam, run the program, and launch Steam again.
+
+- Check the logs to debug the issue.
 
    - For game launch scripts, the logs are present under `GameFiles/logs`
    - For the program, the log is present in the base directory
