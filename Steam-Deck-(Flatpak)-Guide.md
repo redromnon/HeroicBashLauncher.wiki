@@ -10,7 +10,8 @@ _Note: This guide is subject to change over time_
 
 4. [Download the latest release of Bash Launcher (Flatpak version)](https://github.com/redromnon/HeroicBashLauncher/releases).
 
-5. In **Flatseal**, enable the _All user files_ or set the path to the HeroicBashLauncher directory in _Other files_ under **Filesystem** for **Heroic Games Launcher**.
+5. In **Flatseal**, select **Heroic Games Launcher Flatpak** under _Applications_ and allow it to access the directory Bash Launcher. 
+   - i.e. under **Filesystem**, either add the **HeroicBashLauncher** directory as a new in _Other files_ or simply toggle the _All user files_ option for simplicity.
 
 6. Run the `setup.sh` script. 
 
