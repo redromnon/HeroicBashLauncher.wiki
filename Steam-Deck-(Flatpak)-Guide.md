@@ -39,13 +39,17 @@ If you're having problems in running the executable or launching a game's launch
 
 - Make sure the game launches from **Heroic Games Launcher**.
 
-- Sometimes, the program fails to run when Steam is already running in the background. Exit Steam, run the program, and launch Steam again.
+- In some cases, the program fails to run when **Steam** is already running in the background. Exit Steam, run the program, and launch Steam again.
+
+- The program will crash if the **shorcuts.vdf** file is not found. It is present in `/.steam/steam/userdata/<Your-Steam-ID>/config/shortcuts.vdf`. (Multiple account support coming soon)
+
+- The program will also crash or fail to run the launch script if any of the game-related folder name has a special character (like **Wine Prefix**). Consider deleting that symbol.
 
 - Check the logs to debug the issue.
 
    - For game launch scripts, the logs are present under `GameFiles/logs`
    - For the program, the log is present in the base directory
 
-Feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Discord.
+Feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Heroic's Discord channel.
 
  
