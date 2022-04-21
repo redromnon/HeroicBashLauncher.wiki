@@ -45,11 +45,13 @@ If you're having problems in running the executable or launching a game's launch
 
 - The program will also crash or fail to run the launch script if any of the game-related folder name has a special character (like **Wine Prefix**). Consider deleting that symbol.
 
+- Don't enable the Proton compatibility layer for the newly added launch script. You're not trying to run a game but a script.
+
 - Check the logs to debug the issue.
 
    - For game launch scripts, the logs are present under `GameFiles/logs`
    - For the program, the log is present in the base directory
 
-Feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Heroic's Discord channel.
+If it's not working for you, feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Heroic's Discord channel.
 
  
