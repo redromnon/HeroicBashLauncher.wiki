@@ -45,7 +45,7 @@ If you're having problems in running the executable or launching a game's launch
 
 - The program will also crash or fail to run the launch script if any of the game-related folder name has a special character (like **Wine Prefix**). Consider deleting that symbol.
 
-- Don't enable the **Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script.
+- Don't enable the **Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
 
 - Check the logs to debug the issue.
 
