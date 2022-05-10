@@ -17,7 +17,7 @@ _Note: This guide is subject to change over time_
 
 7. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
 
-8. **If you're a Non-Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
+8. **If you're a Linux Desktop user**, you should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
 
 ## Adding and Running Games from Steam
 
@@ -31,7 +31,7 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 4. Repeat **Step 3** to add more games to **Steam**.
 
-5. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games, along with the game's **cover art**, added to your _Library_.
+5. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games, along with the game's **artwork**, added to your _Library_.
 
 ## Issues
 
@@ -40,8 +40,6 @@ If you're having problems in running the executable or launching a game's launch
 - Make sure the game launches from **Heroic Games Launcher**.
 
 - In some cases, the program fails to run when **Steam** is already running in the background. Exit Steam, run the program, and launch Steam again.
-
-- The program will crash if the **shorcuts.vdf** file is not found. It is present in `/.steam/steam/userdata/<Your-Steam-ID>/config/shortcuts.vdf`. (Multiple account support coming soon)
 
 - The program will also crash or fail to run the launch script if any of the game-related folder name has a special character (like **Wine Prefix**). Consider deleting that symbol.
 
