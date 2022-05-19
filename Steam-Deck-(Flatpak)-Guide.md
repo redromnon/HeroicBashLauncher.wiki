@@ -45,6 +45,8 @@ If you're having problems in running the executable or launching a game's launch
 
 - Don't enable the **Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
 
+- Try using **Wine-GE** instead of **Proton/Proton-GE**, since Proton is made for Steam games in mind.
+
 - Check the logs to debug the issue.
 
    - For game launch scripts, the logs are present under `GameFiles/logs`
