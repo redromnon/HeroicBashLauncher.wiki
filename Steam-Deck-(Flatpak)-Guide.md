@@ -35,13 +35,13 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 ## Issues
 
+**Do note that I don't own a Deck, so you may face Deck-specific issues.**
+
 If you're having problems in running the executable or launching a game's launch script - 
 
 - Make sure you've run the game from Heroic at least once.
 
 - In some cases, the program fails to run when **Steam** is already running in the background. Exit Steam, run the program, and launch Steam again.
-
-- The program will might crash or fail to run the launch script if any of the game-related folder name has a special character (like **Wine Prefix**). Consider deleting that symbol.
 
 - Don't enable the **Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
 
@@ -49,9 +49,9 @@ If you're having problems in running the executable or launching a game's launch
 
 - Check the logs to debug the issue.
 
-   - For game launch scripts, the logs are present under `GameFiles/logs`
+   - For game launch scripts, the logs are present under `GameFiles/logs/`
    - For the program, the log is present in the base directory
 
-If it's not working for you, feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it on Heroic's Discord channel.
+If it's not working for you, feel free to [submit an issue](https://github.com/redromnon/HeroicBashLauncher/issues) or report it in the _heroic-bash-launcher_ channel by joining [Heroic's Discord server](https://discord.gg/kXADMWbqu2). 
 
  
