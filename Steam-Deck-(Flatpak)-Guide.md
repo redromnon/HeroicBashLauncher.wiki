@@ -2,7 +2,7 @@ _Note: This guide is subject to change over time_
 
 ## Setup Guide
 
-1. Install **Heroic Games Launcher** and **Flatseal** from **Discover (Software Store)**.
+1. Install **Heroic Games Launcher**.
 
 2. Log in to your **Epic Games** and/or **GOG account**.
 
@@ -10,8 +10,9 @@ _Note: This guide is subject to change over time_
 
 4. [Download the latest release of Bash Launcher](https://github.com/redromnon/HeroicBashLauncher/releases).
 
-5. In **Flatseal**, select **Heroic Games Launcher Flatpak** under _Applications_ and allow it to access the directory Bash Launcher. 
-   - i.e. under **Filesystem**, either add the **HeroicBashLauncher** directory as a new in _Other files_ or simply toggle the _All user files_ option for simplicity.
+5. Create a folder named **"HeroicBashLauncher"** in `/home/username/Games/Heroic/`
+
+5. Unzip the contents to `/home/username/Games/Heroic/HeroicBashLauncher/`
 
 6. Run the `setup.sh` script. 
 
@@ -41,11 +42,13 @@ If you're having problems in running the executable or launching a game's launch
 
 - Make sure you've run the game from Heroic at least once.
 
-- In some cases, the program fails to run when **Steam** is already running in the background. Exit Steam, run the program, and launch Steam again.
+- In some cases, the program fails to run when Steam is already running in the background. Exit Steam, run the program, and launch Steam again.
 
-- Don't enable the **Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
+- Don't enable the Proton compatibility layer for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
 
-- Try using **Wine-GE** instead of **Proton/Proton-GE**, since Proton is made for Steam games in mind.
+- Try using Wine-GE instead of Proton/Proton-GE, since Proton is made for Steam games in mind.
+
+- Check if the TARGET *(Right Click Game -> Properties -> SHORTCUT)* points to the correct path in Steam.
 
 - Check the logs to debug the issue.
 
