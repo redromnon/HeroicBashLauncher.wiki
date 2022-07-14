@@ -10,15 +10,15 @@ _Note: This guide is subject to change over time_
 
 4. [Download the latest release of Bash Launcher](https://github.com/redromnon/HeroicBashLauncher/releases).
 
-5. Create a folder named **"HeroicBashLauncher"** in `/home/username/Games/Heroic/`
+5. Unzip and place the **HeroicBashLauncher** folder in `/home/username/Games/Heroic/`
 
-5. Unzip the contents to `/home/username/Games/Heroic/HeroicBashLauncher/`
+6. [Configure the settings](https://github.com/redromnon/HeroicBashLauncher#configuring-settings) using the `settings.config` file if you wish to.
 
-6. Run the `setup.sh` script. 
+7. Run the **HeroicBashLauncher** executable. 
 
-7. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
+8. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
 
-8. **If you're a Linux Desktop user**, you should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
+9. **If you're a Linux Desktop user**, you should be greeted by the _Process Finished_ dialog at the end along with the newly generated **AddToSteam.sh** script placed in the above directory.
 
 ## Adding and Running Games from Steam
 
@@ -32,7 +32,7 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 4. Repeat **Step 3** to add more games to **Steam**.
 
-5. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games, along with the game's **artwork**, added to your _Library_.
+5. Restart **Steam** or switch to the **Game Mode UI** to find your **Heroic** games, along with the game's **artwork** (enabled by default), added to your _Library_.
 
 ## Issues
 
@@ -40,15 +40,15 @@ You will find launch scripts for all of your installed games under **GameFiles.*
 
 If you're having problems in running the executable or launching a game's launch script - 
 
-- Make sure you've run the game from Heroic at least once.
+- Make sure you've run the game from Heroic **at least once**.
 
-- In some cases, the program fails to run when Steam is already running in the background. Exit Steam, run the program, and launch Steam again.
+- In some cases, the program fails to run when **Steam** is already running in the background. Exit Steam, run the program, and launch Steam again.
 
-- Don't enable the Proton compatibility layer for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
+- **Don't enable the Proton compatibility layer** for the newly added launch script. You're not trying to run a game but a script. You can set the **Wine/Proton version** under the game's settings in **Heroic** itself.
 
-- Try using Wine-GE instead of Proton/Proton-GE, since Proton is made for Steam games in mind.
+- Try using **Wine-GE** instead of **Proton/Proton-GE**, since Proton is made for Steam games in mind.
 
-- Check if the TARGET *(Right Click Game -> Properties -> SHORTCUT)* points to the correct path in Steam.
+- Check if the **TARGET** *(Right Click Game -> Properties -> SHORTCUT)* points to the correct path in Steam.
 
 - Check the logs to debug the issue.
 
