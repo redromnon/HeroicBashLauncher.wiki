@@ -14,7 +14,7 @@ _Note: This guide is subject to change over time_
 
 6. [Configure the settings](https://github.com/redromnon/HeroicBashLauncher#configuring-settings) using the `settings.config` file if you wish to.
 
-7. Run the **HeroicBashLauncher** executable. 
+7. Run the **HeroicBashLauncher** executable. Don't forget to enable executable permission - you can achieve that by doing a right-click, selecting Properties, and enabling "Allow Launching" or something similar.
 
 8. **If you're a Steam Deck user**, you should be greeted by the _Process Finished_ dialog at the end and your entire **Heroic** library will be automatically synced to **Steam**.
 
