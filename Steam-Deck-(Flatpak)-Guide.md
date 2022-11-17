@@ -1,5 +1,7 @@
 _Note: This guide is subject to change over time_
 
+# Steam Deck users are recommended to use Heroic's built-in _Add To Steam_ feature. 
+
 ## Setup Guide
 
 1. Install **Heroic Games Launcher**.
